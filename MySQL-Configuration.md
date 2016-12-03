@@ -12,7 +12,7 @@ default-character-set=utf8mb4
 
 ### src/main/resources/application-production.yml
 
-`spring` section:
+`spring:` section:
 ```yaml
 spring:
   datasource:
